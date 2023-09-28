@@ -1,0 +1,150 @@
+goos: linux
+goarch: amd64
+pkg: github.com/restic/chunker
+cpu: AMD Ryzen 5 5600X 6-Core Processor             
+BenchmarkChunkerWithSHA256-12    	     434	  55055272 ns/op	 609.47 MB/s
+--- BENCH: BenchmarkChunkerWithSHA256-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+BenchmarkChunker-12              	     586	  40684381 ns/op	 824.75 MB/s
+--- BENCH: BenchmarkChunker-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+PASS
+goos: linux
+goarch: amd64
+pkg: github.com/restic/chunker
+cpu: AMD Ryzen 5 5600X 6-Core Processor             
+BenchmarkChunkerWithSHA256-12    	     440	  54577011 ns/op	 614.81 MB/s
+--- BENCH: BenchmarkChunkerWithSHA256-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+BenchmarkChunker-12              	     601	  39976376 ns/op	 839.36 MB/s
+--- BENCH: BenchmarkChunker-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+PASS
+goos: linux
+goarch: amd64
+pkg: github.com/restic/chunker
+cpu: AMD Ryzen 5 5600X 6-Core Processor             
+BenchmarkChunkerWithSHA256-12    	     440	  54575381 ns/op	 614.83 MB/s
+--- BENCH: BenchmarkChunkerWithSHA256-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+BenchmarkChunker-12              	     598	  39946048 ns/op	 839.99 MB/s
+--- BENCH: BenchmarkChunker-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+PASS
+goos: linux
+goarch: amd64
+pkg: github.com/restic/chunker
+cpu: AMD Ryzen 5 5600X 6-Core Processor             
+BenchmarkChunkerWithSHA256-12    	     439	  54518274 ns/op	 615.47 MB/s
+--- BENCH: BenchmarkChunkerWithSHA256-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+BenchmarkChunker-12              	     598	  39988976 ns/op	 839.09 MB/s
+--- BENCH: BenchmarkChunker-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+PASS
+goos: linux
+goarch: amd64
+pkg: github.com/restic/chunker
+cpu: AMD Ryzen 5 5600X 6-Core Processor             
+BenchmarkChunkerWithSHA256-12    	     440	  54545774 ns/op	 615.16 MB/s
+--- BENCH: BenchmarkChunkerWithSHA256-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+BenchmarkChunker-12              	     601	  39947392 ns/op	 839.97 MB/s
+--- BENCH: BenchmarkChunker-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+PASS
+goos: linux
+goarch: amd64
+pkg: github.com/restic/chunker
+cpu: AMD Ryzen 5 5600X 6-Core Processor             
+BenchmarkChunkerWithSHA256-12    	     439	  54520477 ns/op	 615.45 MB/s
+--- BENCH: BenchmarkChunkerWithSHA256-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+BenchmarkChunker-12              	     598	  39916082 ns/op	 840.62 MB/s
+--- BENCH: BenchmarkChunker-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+PASS
+goos: linux
+goarch: amd64
+pkg: github.com/restic/chunker
+cpu: AMD Ryzen 5 5600X 6-Core Processor             
+BenchmarkChunkerWithSHA256-12    	     438	  54593366 ns/op	 614.62 MB/s
+--- BENCH: BenchmarkChunkerWithSHA256-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+BenchmarkChunker-12              	     601	  40007625 ns/op	 838.70 MB/s
+--- BENCH: BenchmarkChunker-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+PASS
+goos: linux
+goarch: amd64
+pkg: github.com/restic/chunker
+cpu: AMD Ryzen 5 5600X 6-Core Processor             
+BenchmarkChunkerWithSHA256-12    	     440	  54523931 ns/op	 615.41 MB/s
+--- BENCH: BenchmarkChunkerWithSHA256-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+BenchmarkChunker-12              	     598	  39923201 ns/op	 840.47 MB/s
+--- BENCH: BenchmarkChunker-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+PASS
+goos: linux
+goarch: amd64
+pkg: github.com/restic/chunker
+cpu: AMD Ryzen 5 5600X 6-Core Processor             
+BenchmarkChunkerWithSHA256-12    	     440	  54529077 ns/op	 615.35 MB/s
+--- BENCH: BenchmarkChunkerWithSHA256-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+BenchmarkChunker-12              	     600	  39917043 ns/op	 840.60 MB/s
+--- BENCH: BenchmarkChunker-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+PASS
+goos: linux
+goarch: amd64
+pkg: github.com/restic/chunker
+cpu: AMD Ryzen 5 5600X 6-Core Processor             
+BenchmarkChunkerWithSHA256-12    	     438	  54484487 ns/op	 615.85 MB/s
+--- BENCH: BenchmarkChunkerWithSHA256-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+BenchmarkChunker-12              	     598	  39934577 ns/op	 840.24 MB/s
+--- BENCH: BenchmarkChunker-12
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+    chunker_test.go:358: 23 chunks, average chunk size: 1458888 bytes
+PASS
