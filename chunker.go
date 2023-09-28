@@ -196,9 +196,9 @@ func (c *BaseChunker) NextSplitPoint(buf []byte) (int, uint64) {
 	for i, b := range buf {
 		// slide(b)
 		// limit wpos before to elide array bound checks
-		wpos = wpos % windowSize
-		out := win[wpos]
-		win[wpos] = b
+		// reduces stack size by one element
+		out := win[wpos%windowSize]
+		win[wpos%windowSize] = b
 		digest ^= uint64(tab.out[out])
 		wpos++
 
